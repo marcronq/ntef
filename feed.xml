@@ -265,5 +265,16 @@ El nostre capità torna a ser el Santi i escoltarem també les últimes noticies
 			<guid>https://www.ivoox.com/137440159</guid>
 			<itunes:image href="https://static-1.ivoox.com/canales/8/3/7/6/5401635886738_XXL.jpg?ts=1635886815" />
 		</item>
+		<item>
+			<title>6x01 - Retrobament annual</title>
+			<link>https://www.ivoox.com/6x01-retrobament-annual-audios-mp3_rf_184755794_1.html</link>
+			<enclosure url="https://www.ivoox.com/listen_mn_184755794_1.mp3" type="audio/mpeg" length="39563642" />
+			<description>Després d'uns quants mesos de sequera podcastera tornem a retrobar-nos tots plegats pel gaudi dels nostres oients fidels i sobretot el nostre. L'ocasió és molt especial i es nota.</description>
+			<pubDate>Thu, 03 Dec 2026 07:50:01 +0100</pubDate>
+			<itunes:duration>1:22:25</itunes:duration>
+			<itunes:episodeType>full</itunes:episodeType>
+			<guid>https://www.ivoox.com/184755794</guid>
+			<itunes:image href="https://static-1.ivoox.com/canales/8/3/7/6/5401635886738_XXL.jpg?ts=1635886815" />
+		</item>
 	</channel>
 </rss>
